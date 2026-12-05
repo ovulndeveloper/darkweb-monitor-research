@@ -3,7 +3,10 @@
 Evidence-linked, deduplicated research on dark-web monitoring, OSINT, onion discovery, leak-site tracking, and privacy environments.
 
 **Repository type:** URL and directory listing only — no software code, exploit code, or downloadable payloads.
-**Live Url dircet access :** https://apt-6.github.io/atlas/
+
+> **Browse this index as a website:** [**ATLAS**](https://apt-6.github.io/atlas/) is a searchable, categorised interface over these URLs. Search by title, host or description, filter by category, type or `.onion` host, and submit new links. Duplicates are rejected automatically. Source: [`apt-6/atlas`](https://github.com/apt-6/atlas).
+>
+> ▶ **https://apt-6.github.io/atlas/**
 
 **Last verified:** 2026-11-23 (UTC)  
 **Canonical research section:** [`rsearch/`](rsearch/README.md)  
