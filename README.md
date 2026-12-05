@@ -3,6 +3,7 @@
 Evidence-linked, deduplicated research on dark-web monitoring, OSINT, onion discovery, leak-site tracking, and privacy environments.
 
 **Repository type:** URL and directory listing only — no software code, exploit code, or downloadable payloads.
+**Live Url dircet access :** https://apt-6.github.io/atlas/
 
 **Last verified:** 2026-11-23 (UTC)  
 **Canonical research section:** [`rsearch/`](rsearch/README.md)  
