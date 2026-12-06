@@ -1,5 +1,56 @@
 # Dark Web Monitor Research Repo
 
+<!-- 75ocial:lead -->
+**A maintained, deduplicated map of the dark-web monitoring and OSINT ecosystem.**
+6,780 indexed URLs, 32 researched tools, evidence links and verification dates - with no payloads, stolen data or exploit code.
+
+[Browse the live index](https://apt-6.github.io/atlas/) &middot; [Full directory](apps/README.md) &middot; [Research layer](rsearch/README.md) &middot; [Machine-readable catalog](apps/data/catalog.json)
+
+> If this saves you a search, star the repo. Stars are how the next analyst finds it.
+
+## Why this exists
+
+Dark-web link lists are mostly copy-paste: dead links, duplicates, no dates, no evidence. This repository is the opposite. Every entry is a URL with a category and a source; the research layer adds rank, metrics, capabilities, platform notes and a safety note. Nothing here asks you to download or run anything.
+
+## What is inside
+
+| Section | What you get | Size |
+|---|---|---|
+| [`apps/`](apps/README.md) | Browsable directory of dark-web app and tool URLs, normalised and deduplicated | 6,780 URLs, 10 categories |
+| [`rsearch/`](rsearch/README.md) | Evidence-linked research: ranks, metrics, capabilities, exclusions | 20 tools, 6 categories |
+| [`categories/`](categories/) | Curated lists by topic | 5 lists |
+| [`breach_monitoring.md`](breach_monitoring.md), [`commercial_solutions.md`](commercial_solutions.md) | Breach-monitoring and commercial platform notes | 2 briefs |
+| [`ranking_criteria.md`](ranking_criteria.md) | How tools are scored | rubric |
+
+## How it stays honest
+
+- **Deduplication by identity** - normalised name, canonical URL, `owner/repo` and aliases, checked against a registry and an exclusion list.
+- **Evidence over vibes** - every researched entry carries a primary-source URL and a verification date.
+- **Metrics are dated** - stars, forks and user counts are snapshots, not promises.
+- **Safety notes on dual-use tools** - the repository is for defensive research and education.
+- **URL-only** - no software, exploit code or downloadable payloads.
+
+## Who it is for
+
+SOC and CTI analysts mapping a new case, OSINT investigators who need a second source, students learning the shape of the field, and tool authors looking for prior art.
+
+## Start here
+
+1. Open [ATLAS](https://apt-6.github.io/atlas/) and search the topic you are working on.
+2. Read [`rsearch/CATALOG.md`](rsearch/CATALOG.md) for the ranked, justified shortlist.
+3. Check [`ranking_criteria.md`](ranking_criteria.md) before trusting a rank.
+4. Use onion addresses with Tor Browser or Tails, and only inside an authorised scope.
+
+## Contributing
+
+Dead link, wrong category, duplicate, better source: open an issue or a pull request. Read [`CONTRIBUTING.md`](CONTRIBUTING.md) and the deduplication policy first.
+
+## Legal and ethical notice
+
+Research and defensive monitoring only. No stolen data, credential dumps, exploit code or instructions for unauthorised access. You are responsible for the law where you live and the scope you were given.
+
+---
+
 Evidence-linked, deduplicated research on dark-web monitoring, OSINT, onion discovery, leak-site tracking, and privacy environments.
 
 **Repository type:** URL and directory listing only — no software code, exploit code, or downloadable payloads.
